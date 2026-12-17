@@ -2,7 +2,7 @@ rule Python_iOS_Coruna_Misroute_Cleanup_Script
 {
     meta:
         description = "Detects the specific Python script used to clean up iOS 18+ Coruna misrouting in the device management backend"
-        author = "Your Name"
+        author = "ghost"
         date = "2026-12-14"
         reference = "User-provided script analysis"
         severity = "informational"
